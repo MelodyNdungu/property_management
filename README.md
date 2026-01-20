@@ -105,47 +105,7 @@ For production, consider:
 - **MongoDB Atlas**: NoSQL cloud database
 - **PostgreSQL**: Traditional relational database
 
-## 📁 Project Structure
 
-```
-kenya-property-management/
-├── public/
-│   └── index.html
-├── src/
-│   ├── components/        # Reusable UI components
-│   │   ├── Badge.tsx
-│   │   ├── Button.tsx
-│   │   ├── Card.tsx
-│   │   ├── Input.tsx
-│   │   ├── Modal.tsx
-│   │   └── Sidebar.tsx
-│   ├── contexts/          # React context providers
-│   │   └── AuthContext.tsx
-│   ├── pages/             # Page components
-│   │   ├── AdminDashboard.tsx
-│   │   ├── TenantDashboard.tsx
-│   │   ├── Properties.tsx
-│   │   ├── Tenants.tsx
-│   │   ├── Payments.tsx
-│   │   ├── Bills.tsx
-│   │   ├── Reports.tsx
-│   │   ├── Announcements.tsx
-│   │   ├── Settings.tsx
-│   │   └── Login.tsx
-│   ├── services/          # Data services
-│   │   ├── mockData.ts
-│   │   └── localStorage.ts
-│   ├── types/             # TypeScript definitions
-│   │   └── index.ts
-│   ├── utils/             # Utility functions
-│   │   └── exportUtils.ts
-│   ├── App.tsx
-│   ├── index.tsx
-│   └── index.css
-├── tailwind.config.js
-├── package.json
-└── README.md
-```
 
 ## 📜 Available Scripts
 
@@ -218,7 +178,3 @@ Built with ❤️ for Kenyan property managers
 ---
 
 **Note**: This is a demo application. For production use, implement proper backend authentication, database, and security measures. License - See LICENSE file for details
-
-## Support
-
-For support, email support@propertymanager.co.ke
